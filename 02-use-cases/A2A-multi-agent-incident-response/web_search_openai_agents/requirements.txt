@@ -111,7 +111,7 @@ markdown-it-py==4.0.0
     # via rich
 markupsafe==3.0.3
     # via jinja2
-mcp==1.17.0
+mcp==1.28.1
     # via openai-agents
 mdurl==0.1.2
     # via markdown-it-py
@@ -169,7 +169,7 @@ protobuf==6.32.1
     #   proto-plus
 py-openapi-schema-to-json-schema==0.0.3
     # via bedrock-agentcore-starter-toolkit
-pyasn1==0.6.1
+pyasn1==0.6.4
     # via
     #   pyasn1-modules
     #   rsa

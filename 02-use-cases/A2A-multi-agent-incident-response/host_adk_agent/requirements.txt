@@ -265,7 +265,7 @@ markupsafe==3.0.3
     # via
     #   jinja2
     #   mako
-mcp==1.17.0
+mcp==1.28.1
     # via google-adk
 multidict==6.7.0
     # via
@@ -363,7 +363,7 @@ protobuf==6.33.0
     #   grpcio-status
     #   opentelemetry-proto
     #   proto-plus
-pyasn1==0.6.1
+pyasn1==0.6.4
     # via
     #   pyasn1-modules
     #   rsa
